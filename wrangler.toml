@@ -1,0 +1,20 @@
+name = "forex-leads-api"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[triggers]
+crons = ["* * * * *"]
+
+[[kv_namespaces]]
+binding = "ORDERS"
+id = "PASTE_KV_NAMESPACE_ID"
+
+[[r2_buckets]]
+binding = "LEADS"
+bucket_name = "forex-leads-files"
+
+[vars]
+ADDRESS = "0x05b387b7460d02c4503bed7e58d7ba1e1615532d"
+ALLOWED_ORIGIN = "https://YOUR-USERNAME.github.io"
+PUBLIC_URL = "https://forex-leads-api.YOUR-SUBDOMAIN.workers.dev"
+FROM_EMAIL = "Forex Leads Direct <orders@yourdomain.com>"
